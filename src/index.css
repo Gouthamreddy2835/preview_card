@@ -1,0 +1,78 @@
+body{
+    font-family: Outfit, sans-serif;
+    display:flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color: hsl(217, 54%, 11%);
+    color: hsl(215, 51%, 70%);
+    padding: 1rem;
+}
+
+.card{
+    background-color: hsl(216, 50%, 16%);
+    border-radius: 15px;
+    max-width: 300px;
+    width: 100%;
+    padding: 1rem;
+    box-shadow: inset 0 0 0 1px hsl(215, 32%, 27%);
+}
+
+.card__images{
+    position: relative;
+    border-radius: 8px;
+    overflow: hidden;
+    cursor: pointer;
+}
+
+.card__image{
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.card__images-layer{
+    position: absolute;
+    inset: 0;
+    background-color: hsla(178, 100%, 50%, 0.5);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+.card__images:hover .card__images-layer{
+    opacity: 1;
+}
+
+.card__time{
+    display:flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 1rem;
+    padding-bottom: 1rem;
+}
+
+.card__creator{
+    display: flex;
+    align-items: center;
+}
+
+.card__creator img{
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    margin-right: 0.5rem;
+}
+
+.attribution{
+    margin-top: 2rem;
+    font-size: 0.8rem;
+    text-align: center;
+}
+
+.attribution a{
+    color: hsl(178, 100%, 50%);
+}
